@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kraftorium</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #0b0f14;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* NAV */
+nav {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 18px;
+    background: rgba(10,10,10,0.6);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+nav a:hover {
+    color: #00ff9d;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    background: url('https://cdn.pixabay.com/photo/2016/11/29/03/53/man-1868728_1280.jpg') center/cover;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+}
+
+.hero-content {
+    position: relative;
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 4.5rem;
+    margin: 0;
+    letter-spacing: 4px;
+    color: #00ff9d;
+    font-weight: 800;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    opacity: 0.85;
+}
+
+/* SECTIONS */
+section {
+    max-width: 1050px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 25px;
+    border-radius: 16px;
+    margin-top: 15px;
+    font-size: 1.05rem;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+}
+
+/* IMAGE */
+.img {
+    width: 100%;
+    border-radius: 14px;
+    margin-top: 15px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* BUTTON */
+button {
+    background: #00ff9d;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #00cc7a;
+}
+
+/* IMPRESSUM BUTTON */
+.impressum-btn {
+    position: fixed;
+    bottom: 18px;
+    right: 18px;
+    font-size: 11px;
+    padding: 8px 10px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.15);
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    opacity: 0.8;
+}
+
+.impressum-btn:hover {
+    opacity: 1;
+    background: rgba(0,255,157,0.15);
+}
+
+.small {
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#training">Training</a>
+    <a href="#ernahrung">Ernährung</a>
+    <a href="#tagesplan">Tagesplan</a>
+    <a href="#tipps">Tipps</a>
+</nav>
+
+<div class="hero">
+    <div class="hero-content">
+        <h1>KRAFTORIUM</h1>
+        <p>Train smart. Eat clean. Build discipline.</p>
+    </div>
+</div>
+
+<!-- TRAINING -->
+<section id="training">
+    <h2>💪 Trainingsplan (Push / Pull / Legs)</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Push Day</h3>
+            <ul>
+                <li>Bankdrücken – 4x6–8</li>
+                <li>Schrägbank – 3x8–10</li>
+                <li>Schulterdrücken – 3x8</li>
+                <li>Seitheben – 3x12</li>
+                <li>Dips – 3x max</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Pull Day</h3>
+            <ul>
+                <li>Klimmzüge – 4x max</li>
+                <li>Rudern – 4x8</li>
+                <li>Latzug – 3x10</li>
+                <li>Face Pulls – 3x15</li>
+                <li>Curls – 3x10–12</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Leg Day</h3>
+            <ul>
+                <li>Kniebeugen – 4x6–8</li>
+                <li>Beinpresse – 3x10</li>
+                <li>Beinbeuger – 3x12</li>
+                <li>Wadenheben – 4x15</li>
+            </ul>
+        </div>
+
+    </div>
+
+
+</section>
+
+<!-- ERNÄHRUNG -->
+<section id="ernahrung">
+    <h2>🥗 Ernährung</h2>
+
+    <div class="card">
+        <p><b>Ziel:</b> Muskelaufbau = Kalorienüberschuss + Protein</p>
+
+        <ul>
+            <li>1.6–2.2g Protein pro kg Körpergewicht</li>
+            <li>Komplexe Carbs (Reis, Hafer, Kartoffeln)</li>
+            <li>Gesunde Fette (Nüsse, Öl, Avocado)</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Beispiel Tagesessen</h3>
+        <ul>
+            <li>Frühstück: Haferflocken + Banane + Protein</li>
+            <li>Mittag: Reis + Hähnchen + Gemüse</li>
+            <li>Snack: Quark + Nüsse</li>
+            <li>Abend: Kartoffeln + Eier</li>
+        </ul>
+    </div>
+</section>
+
+<!-- TAGESPLAN -->
+<section id="tagesplan">
+    <h2>📅 Tagesplan</h2>
+
+    <div class="card">
+        <ul>
+            <li>07:30 – Aufstehen</li>
+            <li>08:00 – Frühstück</li>
+            <li>12:00 – Mittagessen</li>
+            <li>16:00 – Pre-Workout Snack</li>
+            <li>17:00 – Training</li>
+            <li>19:00 – Abendessen</li>
+            <li>22:30 – Schlaf</li>
+        </ul>
+    </div>
+
+    <img class="img" src="https://cdn.pixabay.com/photo/2017/08/07/14/02/man-2604149_1280.jpg">
+</section>
+
+<!-- TIPPS -->
+<section id="tipps">
+    <h2>🔥 Tipps</h2>
+
+    <div class="card">
+        <p id="tip">Klicke für einen Tipp</p>
+        <button onclick="newTip()">Neuer Tipp</button>
+    </div>
+
+    <p class="small">
+        Hinweis: Nur allgemeine Informationen. Kein Ersatz für Arzt oder Trainer.
+        Training erfolgt auf eigene Gefahr.
+    </p>
+</section>
+
+<!-- IMPRESSUM -->
+<a class="impressum-btn" href="impressum.html">Impressum</a>
+
+<script>
+const tips = [
+    "Technik ist wichtiger als Gewicht.",
+    "Schlaf mindestens 7–9 Stunden.",
+    "Progressive Overload ist entscheidend.",
+    "Ernährung = 70% deines Erfolgs.",
+    "Bleib konstant, nicht perfekt."
+];
+
+function newTip() {
+    document.getElementById("tip").innerText =
+        tips[Math.floor(Math.random() * tips.length)];
+}
+</script>
+
+</body>
+</html>
